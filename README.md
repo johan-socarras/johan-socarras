@@ -9,7 +9,7 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square)
 ![Windows Server](https://img.shields.io/badge/-Windows_Server-0078D6?style=flat-square)
 
-CCNA-certified, bilingual (English/Spanish) IT support and networking technician based in Houston, Texas.
+CCNA-certified, IT support and networking technician based in Houston, Texas.
 I build home labs to practice what I do on the job: Cisco routing and switching in EVE-NG,
 virtualization on Proxmox and VMware, and PowerShell to automate the repetitive parts.
 
