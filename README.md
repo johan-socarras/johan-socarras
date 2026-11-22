@@ -9,7 +9,7 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square)
 ![Windows Server](https://img.shields.io/badge/-Windows_Server-0078D6?style=flat-square)
 
-CCNA-certified, IT support and networking technician based in Houston, Texas.
+CCNA-certified IT support and networking technician based in Houston, Texas.
 I build home labs to practice what I do on the job: Cisco routing and switching in EVE-NG,
 virtualization on Proxmox and VMware, and PowerShell to automate the repetitive parts.
 
@@ -20,7 +20,7 @@ virtualization on Proxmox and VMware, and PowerShell to automate the repetitive 
 - **[Proxmox-Homelab](https://github.com/johan-socarras/Proxmox-Homelab)** – Proxmox VE home lab: filtered DNS over TLS, Tailscale, Prometheus/Grafana monitoring with ntfy alerts, NetBox, nightly backups, and OPNsense, Active Directory and Whonix labs. Configs and troubleshooting write-ups included.
 - **[EVE-NG-Networking-Labs](https://github.com/johan-socarras/EVE-NG-Networking-Labs)** – Cisco networking labs in EVE-NG: multi-site and three-tier campus designs, ASA NAT and ACLs, and a 23-node troubleshooting lab, each with its topology, configs and verification steps.
 - **[VMware-Homelab](https://github.com/johan-socarras/VMware-Homelab)** – VMware Workstation lab that rebuilds itself: nested ESXi 8 on a TrueNAS NFS datastore, unattended installs of Debian, Rocky, Kali, ESXi and Windows Server Core, an isolated lab network and a port-scan audit from Kali. Build files and troubleshooting write-ups included.
-- **[PowerShell-Tools](https://github.com/johan-socarras/PowerShell-Tools)** – PowerShell tools for IT support and Windows administration: Active Directory onboarding and offboarding, subnet inventory, computer health reports, a duplicate file finder and file distribution through GitHub.
+- **[PowerShell-Tools](https://github.com/johan-socarras/PowerShell-Tools)** – PowerShell tools for IT support and Windows administration: Active Directory onboarding and offboarding, subnet inventory, computer health reports, PC diagnostics and cleanup, a duplicate file finder and file distribution through GitHub.
 
 **Apps**
 
