@@ -27,6 +27,7 @@ virtualization on Proxmox and VMware, and PowerShell to automate the repetitive 
 Tools I designed and tested for my own use. The code was written with Claude, and the repositories say so.
 
 - **[Mirryl](https://github.com/johan-socarras/Mirryl)** – Mirror and control your Android phone from your PC, over USB or Wi-Fi. For Windows and Linux, with a one-line install.
+- **[Carrick](https://github.com/johan-socarras/Carrick)** – Send files and folders between computers: direct, end-to-end encrypted, verified piece by piece and resumed after a dropped connection. For Windows and Linux.
 - **[Everwall](https://github.com/johan-socarras/Everwall)** – A different wallpaper on each screen, laid out to suit its shape. Tray app for Windows 11 and Ubuntu (GNOME).
 - **[Notelint](https://github.com/johan-socarras/Notelint)** – A linter for project notes: finds broken links, dead evidence, stale facts and unclaimed files in a markdown knowledge base.
 
